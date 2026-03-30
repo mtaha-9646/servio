@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# Gradle wrapper script for Android build
+
+# Set the path to gradle wrapper
+GRADLEW_PATH="./gradlew"
+
+# Check if gradle wrapper exists
+if [ ! -f "$GRADLEW_PATH" ]; then
+    echo "Downloading Gradle wrapper..."
+    # Download gradle wrapper
+    curl -sSfL https://raw.githubusercontent.com/gradle/gradle/master/gradle/wrapper/gradlew > gradlew
+    chmod +x gradlew
+fi
+
+# Execute gradle command
+exec ./gradlew "$@"
