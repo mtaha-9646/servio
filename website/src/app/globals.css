@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Clay Shadow System */
+  --shadow-clay-sm: 0 2px 8px rgba(0,0,0,0.08), 0 0 0 1px rgba(255,255,255,0.6) inset;
+  --shadow-clay-md: 0 8px 24px rgba(0,0,0,0.12), 0 0 0 1px rgba(255,255,255,0.7) inset, 0 -2px 0 rgba(0,0,0,0.06) inset;
+  --shadow-clay-lg: 0 16px 40px rgba(0,0,0,0.15), 0 0 0 1px rgba(255,255,255,0.8) inset, 0 -3px 0 rgba(0,0,0,0.08) inset;
+  --shadow-clay-btn: 0 6px 20px rgba(0,0,0,0.15), 0 0 0 1px rgba(255,255,255,0.5) inset, 0 -3px 0 rgba(0,0,0,0.15);
+
+  /* Category colors */
+  --cat-plumbers: #dbeafe;
+  --cat-electricians: #fef9c3;
+  --cat-restaurants: #fee2e2;
+  --cat-doctors: #dcfce7;
+  --cat-auto: #f3f4f6;
+  --cat-beauty: #fce7f3;
+  --cat-cleaning: #e0f2fe;
+  --cat-tech: #ede9fe;
+  --cat-landscaping: #d1fae5;
+  --cat-pets: #ffedd5;
+}
+
+@theme inline {
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #faf8f5;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.shadow-clay-sm { box-shadow: var(--shadow-clay-sm); }
+.shadow-clay-md { box-shadow: var(--shadow-clay-md); }
+.shadow-clay-lg { box-shadow: var(--shadow-clay-lg); }
+.shadow-clay-btn { box-shadow: var(--shadow-clay-btn); }
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
